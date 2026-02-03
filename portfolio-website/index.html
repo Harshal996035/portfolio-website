@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Harshal Dakhale | Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f6f8;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1d2671, #c33764);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 36px;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 18px;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .about, .skills, .projects {
+      background: white;
+      margin-bottom: 30px;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #1d2671;
+    }
+
+    .about-content {
+      display: flex;
+      gap: 30px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .about img {
+      width: 200px;
+      border-radius: 50%;
+      border: 4px solid #c33764;
+    }
+
+    .skills ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+      list-style: none;
+    }
+
+    .skills li {
+      background: #1d2671;
+      color: white;
+      padding: 10px;
+      border-radius: 5px;
+      text-align: center;
+    }
+
+    .project {
+      margin-bottom: 15px;
+      padding: 15px;
+      border-left: 4px solid #c33764;
+      background: #f9f9f9;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1d2671;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HOME SECTION -->
+  <header>
+    <h1>Hi, I'm Harshal Dakhale</h1>
+    <p>Web Developer | Computer Engineering Student</p>
+  </header>
+
+  <!-- ABOUT ME -->
+  <section class="about">
+    <h2>About Me</h2>
+    <div class="about-content">
+      <img src="profile.jpg" alt="Profile Photo">
+      <p>
+        I am a Computer Engineering student with a strong interest in web
+        development. I enjoy building interactive and user-friendly web
+        applications using HTML, CSS, and JavaScript. I am continuously
+        learning new technologies to improve my development skills.
+        <br><br>
+        <strong>Education:</strong>  
+        Bachelor of Engineering (Computer Engineering)
+      </p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML5</li>
+      <li>CSS3</li>
+      <li>JavaScript</li>
+      <li>Git & GitHub</li>
+      <li>Responsive Design</li>
+      <li>Basic React</li>
+    </ul>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+      <strong>Interactive Navigation Menu</strong>
+      <p>Fixed navbar with scroll and hover effects using HTML, CSS, and JavaScript.</p>
+    </div>
+
+    <div class="project">
+      <strong>Stopwatch Web Application</strong>
+      <p>Stopwatch with start, pause, reset, and lap functionality.</p>
+    </div>
+
+    <div class="project">
+      <strong>Tic Tac Toe Game</strong>
+      <p>Two-player interactive game with win detection logic.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Harshal Dakhale | Portfolio Website</p>
+  </footer>
+
+</body>
+</html>
